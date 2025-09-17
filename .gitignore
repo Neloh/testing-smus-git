@@ -1,0 +1,6 @@
+Untitled*.ipynb
+*/logs/*
+*.log
+*._ipynb_*
+*_*pycache_/*
+*_*pycache_*
